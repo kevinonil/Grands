@@ -1,0 +1,12 @@
+{
+  "name": "Grands — World Strategy",
+  "short_name": "Grands",
+  "description": "Offline-capable real-time grand strategy sandbox",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1019",
+  "theme_color": "#101522",
+  "orientation": "any",
+  "icons": []
+}

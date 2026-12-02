@@ -1,7 +1,9 @@
 {
-  "name": "Grands — World Strategy",
-  "short_name": "Grands",
-  "description": "Offline-capable real-time grand strategy sandbox",
+  "name": "گرندز — راهبرد جهانی",
+  "short_name": "گرندز",
+  "description": "بازی راهبرد کلان با شبیه‌سازی زنده و قابلیت اجرا به‌صورت آفلاین",
+  "lang": "fa",
+  "dir": "rtl",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

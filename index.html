@@ -9,19 +9,19 @@
 <body>
 <div id="app">
 <header class="topbar">
-  <a class="brand" href="#" aria-label="Grands home"><span class="brand-mark">G</span><span>GRANDS<small>راهبرد جهانی</small></span></a>
-  <div class="world-status"><span class="live-dot"></span><span id="dateLabel">سال ۰۱ · ژانویه</span><span class="divider"></span><span id="worldStatus">شبیه‌سازی جهان</span></div>
+  <a class="brand" href="#" aria-label="صفحه اصلی گرندز"><span class="brand-mark">G</span><span>گرندز<small>راهبرد جهانی</small></span></a>
+  <div class="world-status"><span class="live-dot"></span><span id="dateLabel">سال ۰۱ · فروردین</span><span class="divider"></span><span id="worldStatus">شبیه‌سازی جهان</span></div>
   <div class="top-actions"><button id="saveBtn" class="icon-btn" title="ذخیره بازی">▣ <span>ذخیره</span></button><button id="loadBtn" class="icon-btn" title="بارگذاری بازی">↥ <span>بارگذاری</span></button><button id="helpBtn" class="icon-btn" title="راهنما">? <span>راهنما</span></button></div>
 </header>
 <main class="layout">
 <aside class="left-panel panel">
- <div class="panel-heading"><div><small>کشور شما</small><h2 id="playerName">AURELIA</h2></div><span id="playerFlag" class="flag">☀️</span></div>
- <div class="country-summary"><div><small>رهبر</small><b id="rulerName">Chancellor Elian</b></div><div><small>نوع حکومت</small><b id="government">Republic</b></div></div>
+ <div class="panel-heading"><div><small>کشور شما</small><h2 id="playerName">آورلیا</h2></div><span id="playerFlag" class="flag">☀️</span></div>
+ <div class="country-summary"><div><small>رهبر</small><b id="rulerName">الیان، صدراعظم</b></div><div><small>نوع حکومت</small><b id="government">جمهوری</b></div></div>
  <div class="metric-grid">
-  <div class="metric"><small>خزانه</small><b id="treasury">¤ 12.4B</b><em id="income">+¤ 120M / ماه</em></div>
-  <div class="metric"><small>تولید ناخالص داخلی</small><b id="gdp">¤ 86.2B</b><em>تولید ملی</em></div>
-  <div class="metric"><small>جمعیت</small><b id="population">18.4M</b><em id="growth">+0.8% سالانه</em></div>
-  <div class="metric"><small>ثبات</small><b id="stability">78%</b><div class="meter"><i id="stabilityBar"></i></div></div>
+  <div class="metric"><small>خزانه</small><b id="treasury">۱۲٫۴ میلیارد</b><em id="income">+۱۲۰ میلیون / ماه</em></div>
+  <div class="metric"><small>تولید ناخالص داخلی</small><b id="gdp">۸۶٫۲ میلیارد</b><em>تولید ملی</em></div>
+  <div class="metric"><small>جمعیت</small><b id="population">۱۸٫۴ میلیون</b><em id="growth">+۰٫۸٪ سالانه</em></div>
+  <div class="metric"><small>ثبات</small><b id="stability">۷۸٪</b><div class="meter"><i id="stabilityBar"></i></div></div>
  </div>
  <nav class="section-nav" id="sectionNav">
   <button class="nav-item active" data-tab="overview">◫ <span>نمای کلی</span></button>
@@ -37,7 +37,7 @@
 <section class="map-area">
  <div class="map-toolbar"><div class="map-modes" id="mapModes"><button class="selected" data-mode="political">سیاسی</button><button data-mode="economic">اقتصادی</button><button data-mode="military">نیروهای نظامی</button><button data-mode="population">جمعیت</button><button data-mode="resources">منابع</button></div><div class="map-tools"><button id="zoomOut">−</button><button id="zoomIn">+</button><button id="resetView">⌖</button></div></div>
  <div id="mapViewport" class="map-viewport"><svg id="worldMap" viewBox="0 0 1000 650" role="img" aria-label="نقشه تعاملی جهان خیالی"></svg><div class="map-legend" id="mapLegend">کنترل سیاسی</div><div class="map-hint">برای بررسی، یک استان را انتخاب کنید</div></div>
- <div class="map-bottom"><div><span class="legend-dot yours"></span> کشور شما <span class="legend-dot other"></span> کشورهای دیگر <span class="legend-dot contested"></span> مورد مناقشه</div><div id="provinceCount">36 استان · ۹ کشور</div></div>
+ <div class="map-bottom"><div><span class="legend-dot yours"></span> کشور شما <span class="legend-dot other"></span> کشورهای دیگر <span class="legend-dot contested"></span> مورد مناقشه</div><div id="provinceCount">۳۶ استان · ۹ کشور</div></div>
 </section>
 <aside class="right-panel panel">
  <div class="right-heading"><div><small>گزارش وضعیت جهان</small><h2>رویدادهای جهان</h2></div><span class="pulse">● زنده</span></div>

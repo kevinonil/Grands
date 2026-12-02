@@ -2,3 +2,39 @@
 @media(max-width:1100px){.layout{grid-template-columns:minmax(245px,290px) minmax(0,1fr)}.right-panel{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;min-height:260px}.right-heading{grid-column:1/-1}.selected-info{border-bottom:0;border-left:1px solid #ffffff12}.events-heading{grid-column:2;grid-row:2}.event-feed{grid-column:2;grid-row:3}.map-area{grid-column:2;grid-row:1}.left-panel{grid-column:1;grid-row:1/3}}
 @media(max-width:700px){body{font-size:13px}.topbar{position:relative;min-height:62px;padding:8px 12px;gap:9px}.brand{font-size:14px;gap:8px}.brand-mark{width:36px;height:36px;border-radius:12px;font-size:21px}.brand small{font-size:9px}.world-status{gap:6px;padding:7px 9px;font-size:9px;white-space:nowrap}.top-actions{gap:5px}.icon-btn{padding:8px 9px;font-size:11px}.icon-btn span{display:none}.layout{display:flex;flex-direction:column;padding:9px;gap:10px}.map-area{order:0;min-height:0;border-radius:17px}.map-toolbar{align-items:stretch;flex-direction:column;padding:10px;gap:8px}.map-modes{padding-bottom:2px}.map-modes button{padding:8px 11px;font-size:10px}.map-tools{justify-content:flex-end}.map-tools button{width:34px;height:34px}.map-viewport{height:53vh;min-height:360px;max-height:580px}.map-viewport #worldMap{height:100%;min-height:360px}.map-legend{top:10px;right:10px}.map-hint{right:10px;bottom:10px;font-size:10px}.map-bottom{font-size:9px;flex-wrap:wrap}.left-panel{order:1;min-height:0;border-radius:17px}.panel-heading,.right-heading{padding:15px}.panel-heading h2{font-size:18px}.country-summary{padding:10px}.metric-grid{padding:0 10px 10px;gap:7px}.metric{padding:10px;border-radius:13px}.metric b{font-size:17px}.section-nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:10px}.nav-item{min-height:43px;padding:8px 6px;text-align:center;font-size:11px}.nav-item span{margin:0 3px}.tab-content{padding:13px 14px}.right-panel{order:2;display:flex;min-height:0;border-radius:17px}.selected-info{border-left:0;border-bottom:1px solid #ffffff12;min-height:0}.empty-state{min-height:120px}.event-feed{max-height:250px}.timebar{position:sticky;bottom:0;min-height:62px;padding:8px 10px;gap:7px;flex-wrap:wrap}.time-left{font-size:10px}.time-controls{gap:4px}.time-btn,.speed-btn{padding:7px 9px;font-size:10px}.time-right{display:none}.toast{bottom:82px}.modal{padding:18px}.panel-foot{font-size:9px}}
 @media(max-width:380px){.world-status #worldStatus{display:none}.world-status .divider{display:none}.section-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.time-controls{gap:3px}.speed-btn{padding:6px 7px}}
+
+/* بازطراحی نقشه: استان‌های پیوسته در بلوک‌های کشوری */
+.map-viewport{background:#0b2941!important;background-image:radial-gradient(ellipse at 50% 50%,#24516a55,transparent 70%),linear-gradient(90deg,#9cc4dc0a 1px,transparent 1px),linear-gradient(#9cc4dc0a 1px,transparent 1px)!important;background-size:auto,40px 40px,40px 40px!important}
+#worldMap{min-height:520px}
+.province{stroke:#e9e0f0;stroke-width:1.8;stroke-linejoin:round;filter:drop-shadow(0 3px 3px #0007)}
+.province:hover{filter:brightness(1.22) drop-shadow(0 0 7px #fff8);stroke-width:3}
+.province.selected{stroke:#fff0bd;stroke-width:4;filter:brightness(1.25) drop-shadow(0 0 8px #fff9)}
+.province-label{font-size:11px;stroke:#171020;stroke-width:3.5px}
+.country-map-label{font:800 13px Tahoma,"Vazirmatn",sans-serif;fill:#fff;text-anchor:middle;paint-order:stroke;stroke:#171020;stroke-width:5px;stroke-linejoin:round;pointer-events:none}
+.map-modes button{min-width:94px;font-weight:700}
+.map-modes button.selected{box-shadow:0 4px 16px #a879f555}
+.section-nav{grid-template-columns:repeat(3,minmax(0,1fr));background:#100b19;padding:12px}
+.nav-item{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;text-align:center;border:1px solid #ffffff12;background:linear-gradient(145deg,#21172e,#17111f);font-weight:700}
+.nav-item span{margin:0}
+.nav-item.active{background:linear-gradient(135deg,#8150b6,#492b69);border-color:#c49af4;color:#fff;box-shadow:0 5px 16px #8e56ce33}
+.tab-content{background:#100b18}
+@media(max-width:700px){
+ .topbar{background:linear-gradient(100deg,#1d1230,#0d0a14);border-bottom:1px solid #68488b}
+ .layout{padding:10px;gap:13px}
+ .map-area{border:1px solid #6c4a8d;border-radius:22px;box-shadow:0 10px 32px #0009,0 0 24px #7542b822}
+ .map-toolbar{background:#1b1228;padding:12px}
+ .map-viewport{height:56vh;min-height:390px;max-height:620px}
+ #worldMap{min-height:390px}
+ .map-bottom{padding:12px;background:#1a1226}
+ .left-panel,.right-panel{border:1px solid #ffffff20;border-radius:20px}
+ .panel-heading{background:linear-gradient(120deg,#39214f,#1a1226)}
+ .metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .metric{background:linear-gradient(145deg,#302040,#1b1427);border-color:#62457d}
+ .section-nav{position:sticky;top:0;z-index:5;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;background:#100b19ed;backdrop-filter:blur(12px)}
+ .nav-item{min-height:52px;flex-direction:column;gap:2px;font-size:11px;border-radius:13px}
+ .nav-item span{font-size:10px}
+ .tab-content{min-height:220px;padding:15px}
+ .right-heading{background:linear-gradient(120deg,#39214f,#1a1226)}
+ .selected-info{min-height:150px}
+ .timebar{background:#140e20f5;border-top:1px solid #76549a}
+}

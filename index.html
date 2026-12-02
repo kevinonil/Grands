@@ -10,7 +10,7 @@
 <div id="app">
 <header class="topbar">
   <a class="brand" href="#" aria-label="صفحه اصلی گرندز"><span class="brand-mark">G</span><span>گرندز<small>راهبرد جهانی</small></span></a>
-  <div class="world-status"><span class="live-dot"></span><span id="dateLabel">سال ۰۱ · فروردین</span><span class="divider"></span><span id="worldStatus">شبیه‌سازی جهان</span></div>
+  <div class="world-status" aria-label="وضعیت جهان"><span class="live-dot"></span><span id="dateLabel">سال ۰۱ · فروردین</span><span class="divider"></span><span id="worldStatus">جهان در حال شبیه‌سازی</span></div>
   <div class="top-actions"><button id="saveBtn" class="icon-btn" title="ذخیره بازی">▣ <span>ذخیره</span></button><button id="loadBtn" class="icon-btn" title="بارگذاری بازی">↥ <span>بارگذاری</span></button><button id="helpBtn" class="icon-btn" title="راهنما">? <span>راهنما</span></button></div>
 </header>
 <main class="layout">
@@ -35,14 +35,14 @@
  <div class="panel-foot"><span class="live-dot"></span> شبیه‌سازی محلی <span id="autosaveLabel">· ذخیره خودکار فعال</span></div>
 </aside>
 <section class="map-area">
- <div class="map-toolbar"><div class="map-modes" id="mapModes"><button class="selected" data-mode="political">سیاسی</button><button data-mode="economic">اقتصادی</button><button data-mode="military">نیروهای نظامی</button><button data-mode="population">جمعیت</button><button data-mode="resources">منابع</button></div><div class="map-tools"><button id="zoomOut">−</button><button id="zoomIn">+</button><button id="resetView">⌖</button></div></div>
- <div id="mapViewport" class="map-viewport"><svg id="worldMap" viewBox="0 0 1000 650" role="img" aria-label="نقشه تعاملی جهان خیالی"></svg><div class="map-legend" id="mapLegend">کنترل سیاسی</div><div class="map-hint">برای بررسی، یک استان را انتخاب کنید</div></div>
+ <div class="map-toolbar"><div class="map-modes" id="mapModes" aria-label="لایه‌های نقشه"><button class="selected" data-mode="political">سیاسی</button><button data-mode="economic">اقتصادی</button><button data-mode="military">نیروهای نظامی</button><button data-mode="population">جمعیت</button><button data-mode="resources">منابع</button></div><div class="map-tools"><button id="zoomOut">−</button><button id="zoomIn">+</button><button id="resetView">⌖</button></div></div>
+ <div id="mapViewport" class="map-viewport" aria-label="نقشه جهان؛ برای مشاهده اطلاعات هر استان آن را انتخاب کنید"><svg id="worldMap" viewBox="0 0 1000 650" role="img" aria-label="نقشه تعاملی جهان خیالی"></svg><div class="map-legend" id="mapLegend">کنترل سیاسی</div><div class="map-hint">برای دیدن جزئیات، استان موردنظر را لمس کنید</div></div>
  <div class="map-bottom"><div><span class="legend-dot yours"></span> کشور شما <span class="legend-dot other"></span> کشورهای دیگر <span class="legend-dot contested"></span> مورد مناقشه</div><div id="provinceCount">۳۶ استان · ۹ کشور</div></div>
 </section>
 <aside class="right-panel panel">
  <div class="right-heading"><div><small>گزارش وضعیت جهان</small><h2>رویدادهای جهان</h2></div><span class="pulse">● زنده</span></div>
  <div id="selectedInfo" class="selected-info"><div class="empty-state"><span>⌖</span><b>استانی انتخاب نشده است</b><small>برای دیدن اطلاعات، یکی از استان‌های نقشه را انتخاب کنید.</small></div></div>
- <div class="events-heading"><h3>رویدادهای جهانی</h3><span id="eventCount">۰</span></div><div id="eventFeed" class="event-feed"></div>
+ <div class="events-heading"><h3>آخرین رویدادهای جهان</h3><span id="eventCount">۰</span></div><div id="eventFeed" class="event-feed"></div>
 </aside>
 </main>
 <footer class="timebar"><div class="time-left"><span class="live-dot"></span><b id="timeState">متوقف</b><span class="divider"></span><span id="speedLabel">سرعت ×۱</span></div><div class="time-controls"><button id="pauseBtn" class="time-btn">Ⅱ</button><button data-speed="1" class="speed-btn active">×۱</button><button data-speed="2" class="speed-btn">×۲</button><button data-speed="5" class="speed-btn">×۵</button><button data-speed="10" class="speed-btn">×۱۰</button><button data-speed="25" class="speed-btn">×۲۵</button></div><div class="time-right">هر گام شبیه‌سازی برابر با یک ماه است</div></footer>

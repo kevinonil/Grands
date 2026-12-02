@@ -1,69 +1,49 @@
-# GRANDS — World Strategy
+# گرندز — راهبرد جهانی
 
-A browser-based, real-time grand-strategy sandbox. This repository currently contains the first playable foundation, not the full feature list of a commercial-scale grand strategy title.
+بازی راهبرد کلان تحت وب با شبیه‌سازی زنده و قابلیت اجرا به‌صورت آفلاین. این مخزن در حال حاضر شامل نسخه اولیه قابل‌بازی است و هنوز یک بازی راهبردی کامل در مقیاس تجاری نیست.
 
-## Run locally
+## اجرای محلی
+نیازی به نصب وابستگی یا فرایند ساخت نیست.
 
-No build step or package manager is required.
+۱. مخزن را دریافت کنید.
+۲. پوشه را با یک وب‌سرور محلی اجرا کنید؛ اجرای مستقیم با `file://` برای سرویس‌ورکر مناسب نیست.
+۳. نشانی محلی را در مرورگر باز کنید.
 
-1. Clone or download this repository.
-2. Serve the folder over HTTP (service workers do not work reliably from `file://`).
-3. Open the local address in a modern browser.
-
-Example with Python:
+نمونه با پایتون:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+سپس نشانی `http://localhost:8000` را باز کنید.
 
-## Deploy with GitHub Pages
+## انتشار با GitHub Pages
+۱. وارد بخش **Settings → Pages** مخزن شوید.
+۲. در قسمت **Build and deployment**، گزینه **GitHub Actions** را انتخاب کنید.
+۳. منتظر پایان موفق گردش‌کار انتشار بمانید و نشانی منتشرشده را باز کنید.
 
-1. Open repository **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select `main` and `/(root)`, then Save.
-4. Wait for the Pages deployment and open the published URL.
+## امکانات فعلی
+- جهان خیالی شامل ۹ کشور و ۳۶ استان قابل انتخاب.
+- حالت‌های نقشه سیاسی، اقتصادی، نظامی، جمعیتی و منابع.
+- شبیه‌سازی ماهانه با امکان توقف و سرعت‌های ×۱، ×۲، ×۵، ×۱۰ و ×۲۵.
+- سامانه‌های ساده‌شده اقتصاد، جمعیت، ثبات، پژوهش و دیپلماسی.
+- پیشرفت مستقل کشورهای تحت کنترل هوش مصنوعی و رویدادهای جهانی.
+- توسعه استان، سرمایه‌گذاری، سیاست مالیاتی، خدمات عمومی و پژوهش.
+- ذخیره و بارگذاری محلی و ذخیره پوسته برنامه برای استفاده آفلاین پس از نخستین بارگذاری.
+- رابط کاربری فارسی و راست‌چین.
 
-The app is static, so GitHub Pages is sufficient. No server or account login is required.
+## معماری
+- `index.html`: ساختار اصلی رابط.
+- `style.css`: ظاهر واکنش‌گرا و راست‌چین.
+- `app.js`: داده‌های جهان، وضعیت شبیه‌سازی، نمایش رابط، رویدادهای هوش مصنوعی و ذخیره محلی.
+- `sw.js`: حافظه نهان پوسته برنامه.
+- `manifest.webmanifest`: فراداده برنامه وب پیش‌رونده.
 
-## Controls
+## محدودیت‌های شناخته‌شده
+این نسخه هنوز اطلس جغرافیایی واقعی، داده‌های تاریخی کشورها، زنجیره کامل تولید و تجارت، انتخابات و احزاب، معاهده‌های چندمرحله‌ای، ویرایشگر سناریو، چندین جایگاه ذخیره مستقل، چندنفره آنلاین یا سامانه کامل جنگ و صلح را ندارد. موارد نقشه راه را نباید با قابلیت‌های پیاده‌سازی‌شده اشتباه گرفت.
 
-- Pause / resume the simulation.
-- Simulation speeds: ×1, ×2, ×5, ×10 and ×25.
-- Select provinces, inspect their data and switch map overlays.
-- Manage taxes, national investment, public services, research and diplomatic relations.
-- Save and load the world locally in the current browser.
-- The app shell is cached by a service worker for subsequent offline visits.
+## ذخیره‌سازی و حالت آفلاین
+سرویس‌ورکر پس از نخستین بارگذاری موفق، فایل‌های اصلی برنامه را ذخیره می‌کند. اطلاعات بازی در حافظه محلی مرورگر نگهداری می‌شود؛ پاک‌کردن داده‌های سایت می‌تواند آن‌ها را حذف کند. برای نسخه‌های بعدی، خروجی/ورودی ذخیره و چند جایگاه ذخیره مستقل پیشنهاد می‌شود.
 
-One simulation tick represents one month. All nations receive economic, demographic, stability and technology updates; AI countries also adjust their broad strategic indicators.
-
-## Architecture
-
-- `index.html`: application shell and semantic UI regions.
-- `style.css`: responsive dark strategy-game interface.
-- `app.js`: world data, simulation state, UI rendering, AI event generation, local saves and controls.
-- `sw.js`: offline application-shell cache.
-- `manifest.webmanifest`: installable PWA metadata.
-
-## Current playable scope
-
-- Fictional world with 9 nations and 36 selectable provinces.
-- Political, economic, military, population and resource map modes.
-- Monthly real-time simulation with pause and speed controls.
-- Simplified economic, population, stability, research and diplomacy systems.
-- AI-driven national progression and world events.
-- Province development, investment, tax policy, welfare and research actions.
-- Local save/load and service-worker caching.
-
-## Not implemented yet
-
-This foundation does **not** yet include a geographically accurate world atlas, historical country data, detailed army/navy/air force unit simulation, full trade/production chains, elections/parties/ministers, treaties and negotiation trees, custom scenario editor, multiple named save slots, cloud multiplayer, or a complete combat/occupation/peace system. UI or roadmap mentions must not be mistaken for completed systems. These require additional data, systems and testing.
-
-## Offline and storage notes
-
-The service worker caches the app shell after its first successful online load. Save data uses browser local storage. Browser storage can be cleared by the user or browser, so export/import and IndexedDB-backed multi-slot saves are recommended next steps. A first visit still requires access to the hosted files.
-
-## Development principles
-
-Keep simulation rules in the game-state layer, render UI from state, and avoid coupling game logic to DOM event handlers as the project grows. Add automated tests for simulation determinism, save migrations, province ownership and economic invariants before expanding the world model.
+## اصول توسعه
+منطق شبیه‌سازی باید از لایه نمایش جدا بماند. پیش از گسترش سامانه‌ها، آزمون‌های خودکار برای ذخیره، مالکیت استان‌ها، و قواعد اقتصادی اضافه شوند.

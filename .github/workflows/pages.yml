@@ -16,6 +16,20 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Validate JavaScript
+        run: node --check app.js
+      - name: Validate Persian app metadata
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          manifest = json.loads(Path('manifest.webmanifest').read_text(encoding='utf-8'))
+          html = Path('index.html').read_text(encoding='utf-8')
+          assert manifest.get('lang') == 'fa' and manifest.get('dir') == 'rtl'
+          assert '<html lang="fa" dir="rtl">' in html
+          assert 'app.js' in html and 'style.css' in html
+          print('Persian metadata and application shell validated.')
+          PY
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload static site

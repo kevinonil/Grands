@@ -24,3 +24,24 @@ button{font-family:inherit}
 .toast{direction:rtl;text-align:center}
 .province-label{font-family:Tahoma,"Vazirmatn",sans-serif;font-size:12px}
 @media(max-width:700px){.top-actions{margin-right:auto}.world-status{letter-spacing:0}}
+
+/* تایپوگرافی و چیدمان فارسی */
+:root{font-family:Tahoma,"Vazirmatn","Segoe UI",sans-serif}
+html,body{direction:rtl;font-family:Tahoma,"Vazirmatn","Segoe UI",sans-serif}
+button,input,select{font:inherit}
+.topbar,.layout,.timebar{direction:rtl}
+.top-actions{margin-left:0;margin-right:auto}
+.brand{letter-spacing:0;gap:10px}
+.brand small,.world-status,.panel-foot,.tab-title,.map-legend,.map-hint,.map-bottom,.event time,.time-left,.time-right,.speed-btn{font-family:Tahoma,"Vazirmatn",sans-serif;letter-spacing:0}
+.nav-item{text-align:right}
+.nav-item span{margin-left:0;margin-right:7px}
+.info-row b{text-align:left}
+.map-hint{left:auto;right:15px}
+.map-legend{left:auto;right:15px}
+.map-toolbar,.map-bottom,.timebar,.modal,.save-slot{direction:rtl}
+.modal{text-align:right}
+.toast{direction:rtl;text-align:center}
+.province-label{font-family:Tahoma,"Vazirmatn",sans-serif;font-size:12px}
+.game-select{display:block;width:100%;margin:8px 0 14px;padding:11px;border:1px solid var(--line);border-radius:7px;background:#1b2939;color:var(--text);direction:rtl}
+.nav-item{font-family:Tahoma,"Vazirmatn",sans-serif}
+@media(max-width:700px){.top-actions{margin-right:auto}.world-status{letter-spacing:0}}
